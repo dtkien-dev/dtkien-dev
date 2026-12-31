@@ -40,6 +40,22 @@ A portable collection of skills for Codex, Claude Code, and Kiro. Shared workflo
 
 [Read the workflow guide](https://github.com/dtkien-dev/agent-skills/blob/HEAD/docs/skills-workflow.md)
 
+### [redis-mini](https://github.com/dtkien-dev/redis-mini)
+
+A small in-memory key-value server that speaks the Redis protocol, built with only the Rust standard library. It supports key expiry, persists changes to an append-only file, and compacts that file while still serving clients.
+
+**Rust · TCP · RESP · Append-only persistence**
+
+[Read the server code](https://github.com/dtkien-dev/redis-mini/tree/HEAD/src)
+
+### [Shipper Sài Gòn](https://github.com/dtkien-dev/shipper-sai-gon)
+
+A browser game about delivering food by motorbike through the streets of Saigon, in Vietnamese and English. It runs on desktop and mobile, with a riding lesson, shift missions, and three difficulty levels.
+
+**Rust · macroquad · WebAssembly · GitHub Actions**
+
+[Play in your browser](https://dtkien-dev.github.io/shipper-sai-gon/)
+
 [Browse all repositories →](https://github.com/dtkien-dev?tab=repositories)
 
 ## Tech stack
