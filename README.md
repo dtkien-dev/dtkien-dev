@@ -87,12 +87,19 @@ A portable collection of skills for Codex, Claude Code, and Kiro. Shared workflo
 
 ## GitHub dashboard
 
+[![Public repositories, live count](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fdtkien-dev&query=%24.public_repos&label=Public%20repos&style=for-the-badge&labelColor=0D1117&color=167D8D)](https://github.com/dtkien-dev?tab=repositories)
+[![Followers, live count](https://img.shields.io/github/followers/dtkien-dev?label=Followers&style=for-the-badge&labelColor=0D1117&color=167D8D)](https://github.com/dtkien-dev?tab=followers)
+[![Public commits of all time, live count](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dauthor%3Adtkien-dev&query=%24.total_count&label=Commits%20%28all%20time%29&style=for-the-badge&labelColor=0D1117&color=167D8D)](https://github.com/search?q=author%3Adtkien-dev&type=commits)
+[![Public pull requests of all time, live count](https://img.shields.io/github/issues-search?query=author%3Adtkien-dev%20type%3Apr%20is%3Apublic&label=Pull%20requests%20%28all%20time%29&style=for-the-badge&labelColor=0D1117&color=167D8D)](https://github.com/search?q=author%3Adtkien-dev+type%3Apr&type=pullrequests)
+
+Live counts, read from GitHub when the page is viewed. Caching can delay them by a few minutes (followers: 30 minutes or more).
+
 <picture>
   <source media="(max-width: 600px)" srcset="assets/github-stats-mobile.svg">
   <img src="assets/github-stats.svg" alt="GitHub statistics: public repositories, followers, commits and pull requests" width="1200">
 </picture>
 
-Updated hourly · Timestamp in UTC · Commits and pull requests cover the last 12 months. GitHub scheduling and caching may delay updates.
+Snapshot, usually refreshed every 4–11 hours, so it can lag behind the live counts · Timestamp in UTC · Commits and pull requests cover the last 12 months.
 
 <details>
 <summary>Play the contribution snake</summary>
@@ -102,7 +109,7 @@ Updated hourly · Timestamp in UTC · Commits and pull requests cover the last 1
   <img src="assets/github-snake.svg" alt="A snake moving through dtkien-dev's GitHub contribution graph" width="100%">
 </picture>
 
-Generated hourly with [Platane/snk](https://github.com/Platane/snk). Close this section to hide the animation.
+Usually regenerated every 4–11 hours with [Platane/snk](https://github.com/Platane/snk). Close this section to hide the animation.
 
 </details>
 
