@@ -22,6 +22,8 @@ I'm **Doan Trung Kien**, a **Java Backend Engineer** based in Vietnam. I build b
 
 I work with Java, Spring Boot, and Vert.x, verify behavior through automated tests, and optimize services with Redis caching and SQL query tuning. My interests include **distributed systems and event-driven architecture**.
 
+Outside my main Java work, I'm learning **Rust** through side projects, including a small Redis-compatible server and a browser game.
+
 ## Selected projects
 
 ### [ssoauthserver](https://github.com/dtkien-dev/ssoauthserver)
@@ -65,6 +67,7 @@ A browser game about delivering food by motorbike through the streets of Saigon,
 ![Java 21](https://img.shields.io/badge/Java_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Vert.x](https://img.shields.io/badge/Vert.x-782A90?style=for-the-badge&logo=eclipsevertx&logoColor=white)
+![Rust learning](https://img.shields.io/badge/Rust-Learning-CE422B?style=for-the-badge&logo=rust&logoColor=white)
 
 **Data & messaging**
 
@@ -86,7 +89,7 @@ A browser game about delivering food by motorbike through the streets of Saigon,
 
 | Area | Technologies & tools |
 | :--- | :--- |
-| **Languages** | Java 21 · Go |
+| **Languages** | Java 21 · Go · Rust (Learning) |
 | **Backend & frameworks** | Spring Boot · Spring Data · Vert.x · Jmix · Backbase |
 | **APIs & identity** | REST APIs · OpenAPI · Keycloak |
 | **Testing** | JUnit · Mockito · Integration tests |
